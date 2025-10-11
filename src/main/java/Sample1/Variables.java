@@ -10,6 +10,7 @@ public class Variables {
         String Name="Manasha";
         System.out.println("My Name is:"+Name);
 
+
     }
 
     public static void main(String[] args){
